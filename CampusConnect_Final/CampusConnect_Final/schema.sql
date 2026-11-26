@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS app_state(id INTEGER PRIMARY KEY CHECK(id=1), revision BIGINT NOT NULL);
+INSERT INTO app_state(id,revision) SELECT 1,0 WHERE NOT EXISTS(SELECT 1 FROM app_state WHERE id=1);
+CREATE TABLE IF NOT EXISTS tickets(
+ ticket_number INTEGER PRIMARY KEY CHECK(ticket_number>0), arrival_order INTEGER NOT NULL UNIQUE,
+ student_id VARCHAR(200) NOT NULL CHECK(TRIM(student_id)<>''), student_name VARCHAR(300) NOT NULL CHECK(TRIM(student_name)<>''),
+ category VARCHAR(20) NOT NULL CHECK(category IN('ENROLLMENT','DOCUMENT','PAYMENT','ADVISING')),
+ priority INTEGER NOT NULL CHECK(priority BETWEEN 1 AND 5), concern VARCHAR(4000) NOT NULL CHECK(TRIM(concern)<>''),
+ status VARCHAR(20) NOT NULL CHECK(status IN('PENDING','IN_PROGRESS','COMPLETED','CANCELLED'))
+);

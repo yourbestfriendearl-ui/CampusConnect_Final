@@ -1,0 +1,17 @@
+[
+  {
+    "file": "CampusConnect_TSA1_Submission.zip",
+    "sha256": "7285d155810600dbd4ae5a21df3592c8db216a24b654ec54bf0bda2d78b2eaed",
+    "provenance": "supplied archive, unchanged"
+  },
+  {
+    "file": "CampusConnect_TSA2_DW21_Submission.zip",
+    "sha256": "cb1ff7edd95c3161c3add8d988d5f86b6518b2c815b21562f540a9df0f163b2d",
+    "provenance": "supplied archive, unchanged"
+  },
+  {
+    "file": "CampusConnect_TSA3.zip",
+    "sha256": "69b29a54af452cb8b9d65315106575139c21f147d1cd6cf7673ef9ff6307be02",
+    "provenance": "new TSA3 prepared in this task from supplied TSA2"
+  }
+]

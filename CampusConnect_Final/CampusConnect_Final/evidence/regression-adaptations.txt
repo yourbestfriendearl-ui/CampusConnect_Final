@@ -1,0 +1,2 @@
+Original CampusConnect_TSA2/src/test/java/CampusConnectTest.java retained in milestone archive.
+Changes: package/imports; class renamed RegressionTest; highestPriority compared by ticket identity instead of reference identity because returned objects are defensive copies; fixed-capacity rejection replaced by sixth-item acceptance (TSA3 requirement). All other baseline assertions retained.

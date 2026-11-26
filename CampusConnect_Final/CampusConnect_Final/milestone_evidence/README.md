@@ -1,0 +1,7 @@
+# Milestone evidence
+
+These source archives are retained unchanged as supplied. Their original internal statements and historical test outputs are not newly certified here. The release-specific test results are in the top-level evidence folder.
+
+CampusConnect_TSA3.zip is the newly prepared TSA3, not a previously assessed submission.
+
+No TSA4 archive was supplied or fabricated. The final Swing/JDBC integration was newly implemented under the requested scope.

@@ -1,0 +1,21 @@
+PASS | T01 category estimates and priority boundaries
+  input CC-001 -> Ticket CC-001 already exists. Choose another number.; retained=3
+PASS | T02 duplicate ID leaves map queue set unchanged
+  Cannot change PENDING to COMPLETED. Pending work must start before completion; terminal tickets cannot reopen.
+PASS | T03 invalid PENDING to COMPLETED recovers
+PASS | T04 empty queue returns Optional.empty
+PASS | T05 missing ticket and student searches
+PASS | T06 priority estimate ID sorting ties
+  RequestSummary[byCategory={ENROLLMENT=1, DOCUMENT=1, PAYMENT=1, ADVISING=0}, byStatus={PENDING=3, IN_PROGRESS=0, COMPLETED=0, CANCELLED=0}, averageDays=1.6666666666666667, uniqueStudents=2, total=3]
+PASS | T07 counts and average verified
+PASS | T08 FIFO processes arrival not sorted priority
+PASS | T09 deletion synchronizes queue and unique students
+PASS | T10 defensive list and entity copies
+PASS | T11 category status filter and student search
+PASS | T12 terminal status cannot reopen
+PASS | T13 restore preserves queue order and status
+PASS | T14 TSA2 compatibility no fixed batch limit
+PASS | T15 exception wrapping retains original cause
+PASS | T16 missing remove and null status keep state
+TOTAL: 16 passed, 0 failed
+EXIT=0

@@ -1,0 +1,18 @@
+digraph G { graph [rankdir=TB,bgcolor="white",pad="0.25",nodesep="0.30",ranksep="0.50"]; node [shape=box,style="rounded,filled",fillcolor="#ecf4f6",color="#537787",fontname="Helvetica",fontsize=11,margin="0.14,0.10"]; edge [fontname="Helvetica",fontsize=9,color="#537787"];
+
+    request [label="ServiceRequest (abstract)\ngetTicketId(), getPriority()\nestimateDays(), withStatus()"];
+    capability [label="Prioritizable (interface)\ngetPriority(), setPriority()"];
+    student [label="Student\nimmutable ID and name"];
+    enrollment [label="EnrollmentRequest\nbase: 3 days"];
+    document [label="DocumentRequest\nbase: 2 days"];
+    payment [label="PaymentConcern\nbase: 1 day"];
+    advising [label="AdvisingRequest\nbase: 4 days"];
+    service [label="RequestService\nMap / Queue / Set\nadd, find, updateStatus, remove\nprocessNext, listAll, summary"];
+    summary [label="RequestSummary (record)\ncounts and average"];
+    result [label="Result<T> (record)\nvalue or checked domain failure"];
+    capability -> request [label="implemented by",style=dashed];
+    request -> enrollment [label="extends",dir=back];request -> document [dir=back];request -> payment [dir=back];request -> advising [dir=back];
+    service -> request [label="owns copies"];request -> student [label="has one"];
+    service -> summary [label="returns"];result -> service [label="wraps an operation",style=dashed];
+  
+}

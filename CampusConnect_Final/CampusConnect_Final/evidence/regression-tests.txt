@@ -1,0 +1,43 @@
+PASS | T1 normal payment | expected=1 | actual=1
+PASS | T2 lower boundary | expected=1 | actual=1
+PASS | T3 invalid upper input | expected=true | actual=true
+PASS | T4 advising priority rule | expected=3 | actual=3
+PASS | T5 summary including first tied request | expected=true | actual=true
+PASS | P1 common reference runtime dispatch | expected=2 1 4 3  | actual=2 1 4 3 
+PASS | P2 interface update then runtime dispatch | expected=1 1 3 2  | actual=1 1 3 2 
+PASS | Rule matrix ENROLLMENT priority 1 | expected=3 | actual=3
+PASS | Rule matrix ENROLLMENT priority 2 | expected=3 | actual=3
+PASS | Rule matrix ENROLLMENT priority 3 | expected=3 | actual=3
+PASS | Rule matrix ENROLLMENT priority 4 | expected=3 | actual=3
+PASS | Rule matrix ENROLLMENT priority 5 | expected=2 | actual=2
+PASS | Rule matrix DOCUMENT priority 1 | expected=2 | actual=2
+PASS | Rule matrix DOCUMENT priority 2 | expected=2 | actual=2
+PASS | Rule matrix DOCUMENT priority 3 | expected=2 | actual=2
+PASS | Rule matrix DOCUMENT priority 4 | expected=2 | actual=2
+PASS | Rule matrix DOCUMENT priority 5 | expected=1 | actual=1
+PASS | Rule matrix PAYMENT priority 1 | expected=1 | actual=1
+PASS | Rule matrix PAYMENT priority 2 | expected=1 | actual=1
+PASS | Rule matrix PAYMENT priority 3 | expected=1 | actual=1
+PASS | Rule matrix PAYMENT priority 4 | expected=1 | actual=1
+PASS | Rule matrix PAYMENT priority 5 | expected=1 | actual=1
+PASS | Rule matrix ADVISING priority 1 | expected=4 | actual=4
+PASS | Rule matrix ADVISING priority 2 | expected=4 | actual=4
+PASS | Rule matrix ADVISING priority 3 | expected=4 | actual=4
+PASS | Rule matrix ADVISING priority 4 | expected=4 | actual=4
+PASS | Rule matrix ADVISING priority 5 | expected=3 | actual=3
+PASS | Blank ID | expected=true | actual=true
+PASS | Null name | expected=true | actual=true
+PASS | Null student | expected=true | actual=true
+PASS | Blank concern | expected=true | actual=true
+PASS | Priority zero | expected=true | actual=true
+PASS | Invalid setter | expected=true | actual=true
+PASS | Failed setter preserves state | expected=5 | actual=5
+PASS | Unknown category | expected=true | actual=true
+PASS | Dynamic manager accepts sixth request | expected=6 | actual=6
+PASS | Null request | expected=true | actual=true
+PASS | Empty average | expected=0.0 | actual=0.0
+PASS | Empty highest | expected=true | actual=true
+PASS | Duplicate request | expected=true | actual=true
+PASS | Static ticket sequence | expected=39 | actual=39
+TOTAL: 41 checks passed; 0 failed.
+EXIT=0
